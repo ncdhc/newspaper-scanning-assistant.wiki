@@ -1,6 +1,6 @@
 ### Introduction
 
-Scanning Assistant is a tiny application meant to assist scanning technicians in creating frame-level metadata for newspapers during scanning.
+Scanning Assistant (code name: PaperBoy) is a tiny application meant to assist scanning technicians in creating frame-level metadata for newspapers during scanning.
 
 In a mobile-compatible interface it:
 
